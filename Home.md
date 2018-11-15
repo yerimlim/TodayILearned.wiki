@@ -26,3 +26,9 @@ To be continued....
 - 다양한 통계분포들을 한 곳에 정리한 블로그 글. [링크](https://forums.alina.ai/t/probability-distribution/103?u=thoh&fbclid=IwAR3abjNi2GGUOiZBybch7LTpHqXrfAifRVpK3ENpODVzvt8Lt8cvUCtgTXg)
 
 
+<br><br>
+
+### 추후 정리해야할 포스팅들
+
+- 분포를 추정하고 Naive Bayes를 이용해 재방문 확률을 계산한 캐글 포스팅. [링크])(http://kweonwooj.tistory.com/31)
+
