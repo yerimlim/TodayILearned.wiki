@@ -30,5 +30,6 @@ To be continued....
 
 ### 추후 정리해야할 포스팅들
 
-- 분포를 추정하고 Naive Bayes를 이용해 재방문 확률을 계산한 캐글 포스팅. [링크])(http://kweonwooj.tistory.com/31)
+- 분포를 추정하고 Naive Bayes를 이용해 재방문 확률을 계산한 캐글 포스팅. [링크](http://kweonwooj.tistory.com/31)
+
 
