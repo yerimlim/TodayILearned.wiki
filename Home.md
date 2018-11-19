@@ -17,7 +17,7 @@ To be continued....
 
 #### Xgboost에 대한 자료 
 
-- xbgoost의 원리를 한글로 정리한 슬라이드. [링크](https://www.slideshare.net/ssuser55d0a21/machine-learning-boosting-20180424?fbclid=IwAR0N8IaJ1e7RwewhLn72vu5U1egJfaubr-PqloWlpESe8_ySaUe4TdpwFXs)
+- xgboost의 원리를 한글로 정리한 슬라이드. [링크](https://www.slideshare.net/ssuser55d0a21/machine-learning-boosting-20180424?fbclid=IwAR0N8IaJ1e7RwewhLn72vu5U1egJfaubr-PqloWlpESe8_ySaUe4TdpwFXs)
 - 뉴욕대 창키 챈 교수가 정리한 xgsoot 슬라이드. 직관적인 그림과 간단한 수식을 설명해 놓아 이해하기 좋다. [링크](https://homes.cs.washington.edu/~tqchen/pdf/BoostedTree.pdf?fbclid=IwAR0nSG2ArcHdEIUUuMfgpfWCvYpVGAKEm8eDdbrgjqA1unalixHPb58UiCg)
 
 
