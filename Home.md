@@ -68,6 +68,7 @@ To be continued....
 ![Imgur](https://i.imgur.com/cGyrRJe.png)
 
 - 2018 상반기 쇼핑몰 온라인 트렌드. [신문기사](http://news.donga.com/Economy/BestClick/3/all/20180920/92095501/1)
+
 ![Imgur](https://i.imgur.com/0nTVpu7.png)
 
 트렌드를 예측해서 
@@ -77,6 +78,8 @@ To be continued....
 - 사람들의 소비 패턴을 트렌드라고 정의할 수 있을까?
 
 
-트렌드의 다양한 정의 
+#### 트렌드의 다양한 정의 
 
+- 트렌드를 통해 유효수요를 예측해야한다. [홈쇼핑 MD의 포스팅](https://brunch.co.kr/@goodbrather/19)
+![Imgur](https://i.imgur.com/c7ozmlM.png)
 
